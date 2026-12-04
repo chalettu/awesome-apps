@@ -12,6 +12,10 @@ A whole collection of unique tools and services that help make software dev and 
 - **[Checkmate](https://checkmate.so/)** — *Open-source self-hosted infrastructure monitoring — uptime, servers, containers, pagespeed, and status pages behind one login with no per-monitor pricing* ⭐ 11.1k [TypeScript]
 - **[Kiri](https://github.com/libracoder/kiri)** — *Tiny, fast Rust container runtime for macOS/Windows/Linux — a lightweight Docker Desktop/OrbStack replacement that speaks the Docker Engine API so the docker CLI, Compose, and buildx work unchanged; ~80× faster container starts, a free Ngrok-style tunnel, and built-in single-node Kubernetes* ⭐ 1.4k [Rust]
 
+## Security & Privacy
+
+- **[Trivy](https://github.com/aquasecurity/trivy)** — *Comprehensive security scanner — finds vulnerabilities (CVEs), misconfigurations, secrets, and SBOMs across container images, filesystems, Git repos, Kubernetes clusters, and cloud platforms. Integrates with GitHub Actions, VS Code, and Kubernetes operators* ⭐ 40.0k [Go]
+
 ## Cool Sites & Resources
 
 - **[World Monitor](https://www.worldmonitor.app/)** — *Free open-source geopolitical intelligence dashboard — streams 974 news and OSINT feeds from 1,364 providers onto one live world map with 61 layer types spanning geopolitics, markets, shipping, aviation, and cyber. Used by 2M+ people, no signup required*
