@@ -16,6 +16,10 @@ A whole collection of unique tools and services that help make software dev and 
 
 - **[Trivy](https://github.com/aquasecurity/trivy)** — *Comprehensive security scanner — finds vulnerabilities (CVEs), misconfigurations, secrets, and SBOMs across container images, filesystems, Git repos, Kubernetes clusters, and cloud platforms. Integrates with GitHub Actions, VS Code, and Kubernetes operators* ⭐ 40.0k [Go]
 
+## Networking
+
+- **[TSDProxy](https://github.com/almeidapaulopt/tsdproxy)** — *Automatic Tailscale reverse proxy for Docker containers — one label, zero sidecars, automatic HTTPS. Add `tsdproxy.enable=true` to any container and it's exposed on your Tailnet at `https://myapp.<tailnet>.ts.net`* ⭐ 1.8k [Go]
+
 ## Cool Sites & Resources
 
 - **[World Monitor](https://www.worldmonitor.app/)** — *Free open-source geopolitical intelligence dashboard — streams 974 news and OSINT feeds from 1,364 providers onto one live world map with 61 layer types spanning geopolitics, markets, shipping, aviation, and cyber. Used by 2M+ people, no signup required*
