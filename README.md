@@ -31,3 +31,4 @@ A whole collection of unique tools and services that help make software dev and 
 ## Productivity Apps
 
 - **[Harper](https://writewithharper.com/)** — *Privacy-first offline grammar checker written in Rust — runs locally with sub-10ms suggestions, available as browser/editor extensions and native apps* ⭐ 16.8k [Rust]
+- **[Meetily](https://github.com/Zackriya-Solutions/meetily)** — *Privacy-first AI meeting note taker for Windows, macOS, and Linux — on-device Whisper/Parakeet transcription and speaker diarization with no meeting bot, AI-powered summaries using local or cloud models. Open-source alternative to Granola, Otter, and Fireflies* ⭐ 33.3k [Rust]
