@@ -6,6 +6,10 @@ A whole collection of unique tools and services that help make software dev and 
 - **[Skills Manager](https://skillsmanager.dev/)** — *Install a skill once and deploy it to Claude Code, Codex, Cursor, and 53 more agents from one central library — browse the skills.sh marketplace, sync project skills, and back up to GitHub with no account or telemetry*
 - **[SwitchHosts](https://switchhosts.app/)** — *Manage multiple hosts file configurations and switch between them with a click — supports syntax highlighting, remote hosts with scheduled refresh, and system tray switching across macOS, Windows, and Linux* ⭐ 27.4k [TypeScript]
 
+## Desktop Apps
+
+- **[LinkMyMac](https://linkmymac.com/)** — *Your Android on your Mac — notifications, messages, clipboard sharing, file transfer, and screen mirroring directly between devices over Wi-Fi or USB. No account, no subscription, no cloud relay*
+
 ## DevOps & Infrastructure
 
 - **[Ankusa](https://github.com/jamescarr/ankusa)** — *Durable webhook ingestion infrastructure — deploy as a container, point Stripe, GitHub, Shopify, or any provider at it, and every webhook is verified and durably stored before the provider gets a 2xx, then published to Kafka, RabbitMQ, NATS, SQS, Pub/Sub, or Redis with retries, dead-letter queues, and replay* ⭐ 11 [Elixir]
