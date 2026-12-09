@@ -3,6 +3,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Developer Tools
 
+- **[Review Ninja](https://reviewninja.dev/)** — *Fully local macOS app for reviewing GitHub pull requests and local Cursor branches in whole-repo context, with live previews beside the diff. Native SwiftUI/AppKit, no backend, no account, no telemetry — credentials stay in Keychain, talks directly to GitHub API. Open source (Apache-2.0)* ⭐ 0 [Swift]
 - **[Skills Manager](https://skillsmanager.dev/)** — *Install a skill once and deploy it to Claude Code, Codex, Cursor, and 53 more agents from one central library — browse the skills.sh marketplace, sync project skills, and back up to GitHub with no account or telemetry*
 - **[SwitchHosts](https://switchhosts.app/)** — *Manage multiple hosts file configurations and switch between them with a click — supports syntax highlighting, remote hosts with scheduled refresh, and system tray switching across macOS, Windows, and Linux* ⭐ 27.4k [TypeScript]
 
