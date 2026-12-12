@@ -9,6 +9,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Desktop Apps
 
+- **[Concat](https://github.com/jub0t/Concat)** — *Free, open-source, cross-platform video editor for macOS, Windows, Linux, and Android — auto-captions, voice isolation, text-to-speech with voice cloning, background removal, 100+ effects/transitions, keyframes, speed ramps, 4K export. 100% local, no watermark, no account, no upload. Built-in MCP server for AI agents (`concat --mcp`) and JSON-RPC API for scripting* ⭐ 26.7k [Rust]
 - **[LinkMyMac](https://linkmymac.com/)** — *Your Android on your Mac — notifications, messages, clipboard sharing, file transfer, and screen mirroring directly between devices over Wi-Fi or USB. No account, no subscription, no cloud relay*
 
 ## DevOps & Infrastructure
