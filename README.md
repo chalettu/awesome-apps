@@ -31,9 +31,10 @@ A whole collection of unique tools and services that help make software dev and 
 
 - **[World Monitor](https://www.worldmonitor.app/)** — *Free open-source geopolitical intelligence dashboard — streams 974 news and OSINT feeds from 1,364 providers onto one live world map with 61 layer types spanning geopolitics, markets, shipping, aviation, and cyber. Used by 2M+ people, no signup required*
 
-## Other / Uncategorized
+## Smart Home
 
 - **[Homescape](https://github.com/muratozturkdev/homescape)** — *Render your Home Assistant home as a live, interactive 3D dollhouse in the browser — lights glow, doors open with sensors, and pets move through the house, fully local with no cloud or 3D model files* ⭐ 240 [TypeScript]
+- **[Scrypted](https://github.com/koush/scrypted)** — *High-performance home video integration platform and NVR with smart detections — instant low-latency streaming to HomeKit, Google Home, Alexa, and Home Assistant. Supports most cameras with 24/7 recording, ML-based object/person detection, and a plugin SDK. Self-hosted, no cloud required* ⭐ 6.1k [TypeScript]
 
 ## Productivity Apps
 
