@@ -34,6 +34,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Smart Home
 
+- **[Groundskeeper](https://github.com/Groundskeeper-robot/groundskeeper)** — *Self-hosted recorder, map, and guarded control panel for Yarbo robot mowers — runs in one Docker container on your network. Records every mow with coverage maps on high-res aerial imagery (7-15 cm/pix from 131 GIS sources in 18 countries), 3D replay, schedule windows with wait-reason explanations, and robot health monitoring (RTK, link, battery, deck). Hard interlocks prevent unsafe starts, Home Assistant HACS integration, MCP server included. MIT* ⭐ 12 [Python]
 - **[Homescape](https://github.com/muratozturkdev/homescape)** — *Render your Home Assistant home as a live, interactive 3D dollhouse in the browser — lights glow, doors open with sensors, and pets move through the house, fully local with no cloud or 3D model files* ⭐ 240 [TypeScript]
 - **[Scrypted](https://github.com/koush/scrypted)** — *High-performance home video integration platform and NVR with smart detections — instant low-latency streaming to HomeKit, Google Home, Alexa, and Home Assistant. Supports most cameras with 24/7 recording, ML-based object/person detection, and a plugin SDK. Self-hosted, no cloud required* ⭐ 6.1k [TypeScript]
 
