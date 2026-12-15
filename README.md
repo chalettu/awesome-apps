@@ -29,6 +29,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Cool Sites & Resources
 
+- **[Trendshift](https://trendshift.io/)** — *Live trending GitHub repositories caught as they rise, not after they peak — an alternative to GitHub Trending with daily momentum rankings, featured projects, and a Signal blog analyzing repo growth spikes (release downloads, star velocity). Created by Julian Li*
 - **[World Monitor](https://www.worldmonitor.app/)** — *Free open-source geopolitical intelligence dashboard — streams 974 news and OSINT feeds from 1,364 providers onto one live world map with 61 layer types spanning geopolitics, markets, shipping, aviation, and cyber. Used by 2M+ people, no signup required*
 
 ## Smart Home
