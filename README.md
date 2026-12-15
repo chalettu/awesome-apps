@@ -44,6 +44,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Productivity Apps
 
+- **[cobalt](https://github.com/imputnet/cobalt)** — *Open-source media downloader — paste a link, get the file. No ads, trackers, paywalls, or other nonsense. Supports YouTube, TikTok, Instagram, Twitter, Reddit, SoundCloud, Vimeo, VK, and more. Acts as a fancy proxy (never caches content), self-hostable, web app at cobalt.tools. AGPL-3.0* ⭐ 48.0k [Svelte]
 - **[Harper](https://writewithharper.com/)** — *Privacy-first offline grammar checker written in Rust — runs locally with sub-10ms suggestions, available as browser/editor extensions and native apps* ⭐ 16.8k [Rust]
 - **[Meetily](https://github.com/Zackriya-Solutions/meetily)** — *Privacy-first AI meeting note taker for Windows, macOS, and Linux — on-device Whisper/Parakeet transcription and speaker diarization with no meeting bot, AI-powered summaries using local or cloud models. Open-source alternative to Granola, Otter, and Fireflies* ⭐ 33.3k [Rust]
 - **[Pieces](https://github.com/pieces-app)** — *Local-first productivity platform that captures workflow context and turns it into memory for you and your AI tools — Long-Term Memory, Timeline, conversational workflows, and an MCP server that brings your context into Cursor, Claude Desktop, GitHub Copilot, VS Code, JetBrains, and Codex CLI. Data stays on-device by default*
