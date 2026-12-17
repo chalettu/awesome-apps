@@ -28,6 +28,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Networking
 
+- **[Pangolin](https://github.com/fosrl/pangolin)** — *Open-source reverse proxy and VPN replacement built on WireGuard — zero-trust network access (ZTNA) that gives users access to private apps, servers, and AI models by role, without opening ports. Reverse proxy with automatic HTTPS and SSO, VPN replacement (users connect only to what they're allowed), identity provider sync, full access logging, AI model spending limits and history, and DNS-based ad/malware blocking. Self-host or use Pangolin Cloud. AGPL-3.0 / commercial dual license* ⭐ 24.3k [TypeScript]
 - **[TailRemote](https://github.com/LewisOrton/tailremote)** — *0.5 MB native remote desktop built on Tailscale — macOS, Windows, and Omarchy (Arch Linux/Hyprland). Ultra-low-latency WebRTC with hardware HEVC, up to 120fps, peer-to-peer. Browser viewer on any device (no viewer app needed), no cloud account, no relay. AGPL-3.0* ⭐ 4.4k [C]
 - **[TSDProxy](https://github.com/almeidapaulopt/tsdproxy)** — *Automatic Tailscale reverse proxy for Docker containers — one label, zero sidecars, automatic HTTPS. Add `tsdproxy.enable=true` to any container and it's exposed on your Tailnet at `https://myapp.<tailnet>.ts.net`* ⭐ 1.8k [Go]
 
