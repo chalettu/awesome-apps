@@ -43,6 +43,7 @@ A whole collection of unique tools and services that help make software dev and 
 
 ## Cool Sites & Resources
 
+- **[Pectin](https://github.com/Cosmo/pectin)** — *Run macOS directly on a Raspberry Pi 5, Compute Module 5, or Raspberry Pi 500+ — no virtual machine, macOS runs from its own drive. Hardware-accelerated Metal graphics with GPU-accelerated desktop and hardware cursor, dual displays (4K@60Hz + 1440p@144Hz), HEVC hardware decode, working USB/GPIO/Wi-Fi/Bluetooth/NVMe/camera/fan. Tested on macOS 27.2.1. Sister project to Project Malum. MIT* ⭐ 2.0k [C]
 - **[Trendshift](https://trendshift.io/)** — *Live trending GitHub repositories caught as they rise, not after they peak — an alternative to GitHub Trending with daily momentum rankings, featured projects, and a Signal blog analyzing repo growth spikes (release downloads, star velocity). Created by Julian Li*
 - **[World Monitor](https://www.worldmonitor.app/)** — *Free open-source geopolitical intelligence dashboard — streams 974 news and OSINT feeds from 1,364 providers onto one live world map with 61 layer types spanning geopolitics, markets, shipping, aviation, and cyber. Used by 2M+ people, no signup required*
 
